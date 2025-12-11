@@ -1,0 +1,66 @@
+# Dependencies
+/node_modules
+/be-cbt-spirit-nest/node_modules
+/fe-cbt-spirit-angular/node_modules
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Build artifacts for NestJS (typically generated in /dist)
+/be-cbt-spirit-nest/dist
+/dist
+/be-cbt-spirit-nest/build
+/build
+
+# dotenv environment variable files
+/be-cbt-spirit-nest/.env
+/be-cbt-spirit-nest/.env.development.local
+/be-cbt-spirit-nest/.env.test.local
+/be-cbt-spirit-nest/.env.production.local
+/be-cbt-spirit-nest/.env.local
+
+# temp directory
+/be-cbt-spirit-nest/.temp
+/be-cbt-spirit-nest/.tmp
+
+# Runtime data
+/be-cbt-spirit-nest/pids
+*.pid
+*.seed
+*.pid.lock
+
+# Diagnostic reports (https://nodejs.org/api/report.html)
+/be-cbt-spirit-nest/report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+
+# Build artifacts for Angular (typically generated in /dist)
+/fe-cbt-spirit-angular/dist
+/fe-cbt-spirit-angular/tmp
+/fe-cbt-spirit-angular/out-tsc
+/fe-cbt-spirit-angular/bazel-out
+/fe-cbt-spirit-angular/.angular/cache
+
+# Editor/OS specific files
+.DS_Store
+*.seed
+*.log
+Thumbs.db
+
+# IDEs and editors
+.idea/
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# Visual Studio Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.history/*
